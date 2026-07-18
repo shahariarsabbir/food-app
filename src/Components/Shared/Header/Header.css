@@ -1,0 +1,6 @@
+.active {
+	color: rgb(20, 20, 20);
+}
+a:hover {
+	color: burlywood;
+}
